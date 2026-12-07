@@ -20,4 +20,10 @@ description: "Apresentações realizadas em eventos e instituições"
 
 [<span data-i18n="pres-view">Ver apresentação</span>](/apresentacoes/2cnarq/)
 
+## Preservação de acervos da economia criativa {#btx-2026 data-i18n="pres-btx-title"}
+
+<p data-i18n="pres-btx-desc">Bate-papo com Eric Brasil na Arena Gamepólitan da BTX 2026, no Centro de Convenções Salvador, em 7 de dezembro de 2026.</p>
+
+[<span data-i18n="pres-view">Ver apresentação</span>](/apresentacoes/btx-2026/) · [<span data-i18n="pres-pdf">Baixar PDF</span>](/apresentacoes/btx-2026/btx-2026.pdf)
+
 <p data-i18n="pres-more"><em>Novas apresentações serão adicionadas em breve.</em></p>

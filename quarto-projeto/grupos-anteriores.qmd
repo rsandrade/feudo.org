@@ -32,7 +32,7 @@ description: "Grupos de pesquisa atuais e anteriores na trajetória de Ricardo S
 
 ## GEPICC
 
-<span data-i18n="groups-gepicc-fullname">**Grupo de Estudos de Políticas de Informação, Comunicações e Conhecimento**</span>
+<span data-i18n="groups-gepicc-fullname">**Grupo de Estudos e Pesquisas em Informação, Comunicação e Cultura**</span>
 
 | | |
 |---|---|

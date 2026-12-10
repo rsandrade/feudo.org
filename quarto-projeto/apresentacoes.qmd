@@ -12,18 +12,42 @@ description: "Apresentações realizadas em eventos e instituições"
 
 <p data-i18n="pres-about">Apresentações realizadas por Ricardo Sodré Andrade.</p>
 
-:::{data-i18n="pres-2cnarq-title"}
-## 2ª CNArq: Análise de propostas
-:::
-
-<p data-i18n="pres-2cnarq-desc">Apresentação realizada na 2ª Conferência Nacional de Arquivos (CNArq).</p>
-
-[<span data-i18n="pres-view">Ver apresentação</span>](/apresentacoes/2cnarq/)
-
 ## Preservação de acervos da economia criativa {#btx-2026 data-i18n="pres-btx-title"}
 
 <p data-i18n="pres-btx-desc">Bate-papo com Eric Brasil na Arena Gamepólitan da BTX 2026, no Centro de Convenções Salvador, em 7 de dezembro de 2026.</p>
 
 [<span data-i18n="pres-view">Ver apresentação</span>](/apresentacoes/btx-2026/) · [<span data-i18n="pres-pdf">Baixar PDF</span>](/apresentacoes/btx-2026/btx-2026.pdf)
+
+## Arquivos digitais e plataformas de acesso: apresentação do software livre brasileiro Farinha (Modus Scribendi, UFBA) {#modus-scribendi-2026 data-i18n="pres-modus-title"}
+
+<p data-i18n="pres-modus-desc">Apresentação do software livre brasileiro Farinha no grupo de pesquisa Modus Scribendi, do Instituto de Letras da UFBA, online, em 2 de outubro de 2026.</p>
+
+## Gestão documental no poder executivo: desafios e perspectivas na era digital {#sna-2026-online data-i18n="pres-snaonline-title"}
+
+<p data-i18n="pres-snaonline-desc">Apresentação online na 10ª Semana Nacional de Arquivos, em 12 de junho de 2026.</p>
+
+## Arquivos municipais e cidadania: desafios da preservação digital e acesso {#sna-2026-sergipe data-i18n="pres-snaaju-title"}
+
+<p data-i18n="pres-snaaju-desc">Apresentação no IV Encontro de Gestores e Gestoras Municipais de Instituições Arquivísticas de Sergipe, em Aracaju, em 11 de junho de 2026.</p>
+
+## Arquivos digitais e plataformas de acesso: apresentação do software livre brasileiro Farinha (10ª SNA, Fortaleza) {#sna-2026-ceara data-i18n="pres-snafor-title"}
+
+<p data-i18n="pres-snafor-desc">Apresentação do software livre brasileiro Farinha na mesa “Acesso à informação também é justiça”, da 10ª Semana Nacional de Arquivos, no Arquivo Público do Estado do Ceará (APEC), em Fortaleza, em 8 de junho de 2026.</p>
+
+## Zumví: Acervos — da Produção à Difusão Digital {#zumvi-2026 data-i18n="pres-zumvi-title"}
+
+<p data-i18n="pres-zumvi-desc">Apresentação sobre o Farinha na Mesa 2, “Difusão de Acervos no ambiente digital”, do encontro do Zumví Arquivo Afro Fotográfico, em 29 de maio de 2026, na Casa Zumví, no Rio Vermelho, em Salvador.</p>
+
+[<span data-i18n="pres-view">Ver apresentação</span>](/apresentacoes/zumvi-acervos/)
+
+## Como surgiu o Farinha: trocas de ideias sobre o software {#ebam-2026 data-i18n="pres-ebam-title"}
+
+<p data-i18n="pres-ebam-desc">Mesa do XI Encontro Baiano de Arquivos Públicos Municipais e Institucionais (EBAM+), no Encontro Baiano de Livro, Leitura e Memória — FPC 40 anos, em Salvador, em 29 de abril de 2026.</p>
+
+## 2ª CNArq: Análise de propostas {#cnarq-2026 data-i18n="pres-2cnarq-title"}
+
+<p data-i18n="pres-2cnarq-desc">Apresentação realizada na 2ª Conferência Nacional de Arquivos (CNArq).</p>
+
+[<span data-i18n="pres-view">Ver apresentação</span>](/apresentacoes/2cnarq/)
 
 <p data-i18n="pres-more"><em>Novas apresentações serão adicionadas em breve.</em></p>

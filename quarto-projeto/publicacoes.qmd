@@ -3,7 +3,7 @@ title: "Publicações"
 lang: pt-BR
 toc: true
 page-navigation: true
-description: "Publicações acadêmicas: livros, artigos, comunicações em eventos e preprints"
+description: "Publicações acadêmicas: livros, artigos, comunicações em eventos, preprints, textos de divulgação e produção técnica"
 ---
 
 <script>document.body.dataset.i18nPageTitle='page-publicacoes-title';document.body.dataset.i18nPageDesc='page-publicacoes-desc';</script>
@@ -15,9 +15,7 @@ description: "Publicações acadêmicas: livros, artigos, comunicações em even
 :::
 
 ::: {.pub-section .pub-section--books}
-:::{data-i18n="books-title"}
-## Livros
-:::
+## Livros {data-i18n="books-title"}
 
 <p data-i18n="pubs-books-about">Quatro livros publicados, sendo um como autor e três como organizador.</p>
 
@@ -27,7 +25,7 @@ description: "Publicações acadêmicas: livros, artigos, comunicações em even
 
 ![](files/images/books/book4_cover.jpg){width="200px" fig-class="book-cover"}
 
-<span data-i18n-html="pubs-role-organizer"><strong>Papel:</strong> Organizador</span> · <span data-i18n-html="pubs-publisher"><strong>Editora:</strong></span> 9Bravos · **Ano:** 2014
+<span data-i18n-html="pubs-role-organizer"><strong>Papel:</strong> Organizador</span> · <span data-i18n-html="pubs-publisher"><strong>Editora:</strong></span> 9Bravos · <span data-i18n-html="pubs-year"><strong>Ano:</strong></span> 2014
 
 [Skoob](https://www.skoob.com.br/pt/book/429771)
 :::
@@ -37,7 +35,7 @@ description: "Publicações acadêmicas: livros, artigos, comunicações em even
 
 ![](files/images/books/book3_cover.jpg){width="200px" fig-class="book-cover"}
 
-<span data-i18n-html="pubs-role-organizer"><strong>Papel:</strong> Organizador</span> · <span data-i18n-html="pubs-publisher"><strong>Editora:</strong></span> 9Bravos · **Ano:** 2013
+<span data-i18n-html="pubs-role-organizer"><strong>Papel:</strong> Organizador</span> · <span data-i18n-html="pubs-publisher"><strong>Editora:</strong></span> 9Bravos · <span data-i18n-html="pubs-year"><strong>Ano:</strong></span> 2013
 
 [Amazon](https://www.amazon.com.br/Mundos-Distantes-Ricardo-Sodr%C3%A9-Andrade/dp/8567178002)
 :::
@@ -47,7 +45,7 @@ description: "Publicações acadêmicas: livros, artigos, comunicações em even
 
 ![](files/images/books/book2_cover.jpg){width="200px" fig-class="book-cover"}
 
-<span data-i18n-html="pubs-role-author"><strong>Papel:</strong> Autor</span> · <span data-i18n-html="pubs-publisher"><strong>Editora:</strong></span> 9Bravos · **Ano:** 2011
+<span data-i18n-html="pubs-role-author"><strong>Papel:</strong> Autor</span> · <span data-i18n-html="pubs-publisher"><strong>Editora:</strong></span> 9Bravos · <span data-i18n-html="pubs-year"><strong>Ano:</strong></span> 2011
 
 [Livraria 9Bravos (arquivo)](https://web.archive.org/web/20251213092545/https://livraria.9bravos.com.br/produto/a-ordem-dos-arquivistas-centesimo/)
 :::
@@ -57,7 +55,7 @@ description: "Publicações acadêmicas: livros, artigos, comunicações em even
 
 ![](files/images/books/book1_cover.jpg){width="200px" fig-class="book-cover"}
 
-<span data-i18n-html="pubs-role-organizer"><strong>Papel:</strong> Organizador</span> · <span data-i18n-html="pubs-publisher"><strong>Editora:</strong></span> EDUFBA · **Ano:** 2010
+<span data-i18n-html="pubs-role-organizer"><strong>Papel:</strong> Organizador</span> · <span data-i18n-html="pubs-publisher"><strong>Editora:</strong></span> EDUFBA · <span data-i18n-html="pubs-year"><strong>Ano:</strong></span> 2010
 
 [Repositório UFBA](https://repositorio.ufba.br/handle/ri/7315)
 :::
@@ -65,9 +63,7 @@ description: "Publicações acadêmicas: livros, artigos, comunicações em even
 :::
 
 ::: {.pub-section .pub-section--articles}
-:::{data-i18n="articles-title"}
-## Artigos em periódicos
-:::
+## Artigos em periódicos {data-i18n="articles-title"}
 
 <p data-i18n="pubs-articles-about">Dez artigos publicados em periódicos científicos nacionais e internacionais.</p>
 
@@ -93,9 +89,7 @@ description: "Publicações acadêmicas: livros, artigos, comunicações em even
 :::
 
 ::: {.pub-section .pub-section--conferences}
-:::{data-i18n="conferences-title"}
-## Comunicações em eventos
-:::
+## Comunicações em eventos {data-i18n="conferences-title"}
 
 <p data-i18n="pubs-conferences-about">Vinte e uma comunicações apresentadas em eventos científicos nacionais e internacionais.</p>
 
@@ -143,9 +137,35 @@ description: "Publicações acadêmicas: livros, artigos, comunicações em even
 :::
 
 ::: {.pub-section .pub-section--preprints}
-:::{data-i18n="preprints-title"}
-## Preprints
-:::
+## Preprints {data-i18n="preprints-title"}
 
 1. **Social-RAG: A Retrieval-Augmented Generation Pipeline for Computational Social Science Research on Telegram**. Nascimento, T. A.; Brasil, A.; Santos, G.; Andrade, G.; Andrade, R. S.; Barreto, E. *SocArXiv*, 2026. [Preprint](https://osf.io/preprints/socarxiv/wmc2q_v1)
+:::
+
+::: {.pub-section .pub-section--divulgacao}
+## Textos de divulgação {data-i18n="divulg-title"}
+
+<p data-i18n="divulg-about">Textos publicados no Enhanced, projeto de humanidades digitais e inteligência artificial.</p>
+
+1. **Notas sobre a coleção Recortes de Jornais da UFBA**. Enhanced, 6 ago. 2026. [<span data-i18n="link-text">Texto</span>](https://enhanced.inovahd.org/posts/recortes-de-jornais-ufba/)
+
+2. **Dos recortes ao RAG: uma construção de acervo com referência algorítmica**. Enhanced, 1 set. 2026. [<span data-i18n="link-text">Texto</span>](https://enhanced.inovahd.org/posts/dos-recortes-ao-rag-uma-construcao-de-acervo-com-referencia-algoritmica/)
+:::
+
+::: {.pub-section .pub-section--tecnica}
+## Produção técnica {data-i18n="tech-title"}
+
+<p data-i18n="tech-about">Softwares, plataformas e relatórios técnicos de 2026.</p>
+
+1. **Farinha: software livre para gestão de acervos em arquivos permanentes e memoriais**. Andrade, R. S.; Soares, P.; Azevedo, B.; Privat, C. Software, 2026. [farinha.info](https://farinha.info)
+
+2. **Recortes de Jornais da Reitoria da UFBA: consulta ao acervo com IA/RAG**. 2026. [recortes.farinha.info](https://recortes.farinha.info)
+
+3. **DataUFBA: observatório de dados da UFBA**. LABHDUFBA, 2026. [<span data-i18n="link-site">Site</span>](https://labhdufba.github.io/data-ufba-site/)
+
+4. **ScholarSkills: catálogo de skills científicas para agentes de IA**. LABHDUFBA, 2026. [<span data-i18n="link-site">Site</span>](https://labhdufba.github.io/agentesacademicos/)
+
+5. **Enhanced: humanidades digitais e inteligência artificial**. 2026. [<span data-i18n="link-site">Site</span>](https://enhanced.inovahd.org)
+
+6. **Relatório de análise das propostas da 2ª CNArq**. 361 propostas, 34 conferências, 30 abr. 2026. [<span data-i18n="link-page">Página</span>](/2cnarq-analisepropostas/)
 :::

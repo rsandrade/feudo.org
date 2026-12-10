@@ -27,7 +27,7 @@
   async function load(lang) {
     if (cache[lang]) return cache[lang];
     try {
-      const r = await fetch(`/i18n/${lang}.json?v=7`);
+      const r = await fetch(`/i18n/${lang}.json?v=9`);
       if (!r.ok) throw new Error(r.status);
       cache[lang] = await r.json();
       return cache[lang];
@@ -105,6 +105,9 @@
 
     // 1. data-i18n="key" → textContent
     d.querySelectorAll('[data-i18n]').forEach(el => {
+      // Quarto propaga o atributo do heading para o <section> que o envolve:
+      // não sobrescrever contêineres, senão o título e o conteúdo são apagados
+      if (el.tagName === 'SECTION' || el.tagName === 'DIV') return;
       const k = el.getAttribute('data-i18n');
       if (t[k] !== undefined) el.textContent = t[k];
     });

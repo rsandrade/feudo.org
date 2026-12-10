@@ -34,6 +34,8 @@ description: "Grupos de pesquisa atuais e anteriores na trajetória de Ricardo S
 
 <span data-i18n="groups-gepicc-fullname">**Grupo de Estudos e Pesquisas em Informação, Comunicação e Cultura**</span>
 
+<p class="small text-muted"><span data-i18n="groups-gepicc-note">Hoje o grupo se chama Grupo de Estudos de Políticas de Informação, Comunicações e Conhecimento.</span></p>
+
 | | |
 |---|---|
 | <span data-i18n="groups-role">**Função**</span> | <span data-i18n="groups-gepicc-role">Membro (2003–2008)</span> |

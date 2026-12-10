@@ -30,7 +30,7 @@ toc: true
 :::
 
 - <span data-i18n-html="grp-labhd">**[LABHDUFBA](https://labhd.ufba.br)** (Laboratório de Humanidades Digitais da UFBA): Atua desde 2024</span>
-- <span data-i18n-html="grp-cridi">**CRIDI** (Grupo de Estudos sobre Cultura, Representação e Informação Digitais): Coordenador (2019–2026), membro desde 2008. Não participa mais.</span>
+- <span data-i18n-html="grp-cridi">**CRIDI** (Grupo de Estudos sobre Cultura, Representação e Informação Digitais): Coordenador (2019–2026), membro de 2008 a 2026. Não participa mais.</span>
 
 :::{data-i18n="groups-former"}
 ## Grupos anteriores

@@ -23,6 +23,7 @@ toc: true
 - **LinkedIn:** [linkedin.com/in/rsandrade](https://www.linkedin.com/in/rsandrade/)
 - <span data-i18n-html="contact-instagram">**Instagram:** [instagram.com/todosaquelesarquivos](https://instagram.com/todosaquelesarquivos): Perfil pessoal voltado a arquivos, acervos e cultura arquivística</span>
 - **Lattes:** [Currículo Lattes](http://lattes.cnpq.br/5845598056866850)
+- **ORCID:** [0000-0003-3107-3686](https://orcid.org/0000-0003-3107-3686)
 - <span data-i18n-html="contact-medium">**Medium:** <a href="https://medium.com/%40ricsodre">medium.com/&#64;ricsodre</a>: Blog com textos sobre arquivos, tecnologia e humanidades digitais</span>
 
 :::{data-i18n="contact-address"}

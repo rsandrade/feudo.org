@@ -18,8 +18,8 @@ description: "Grupos de pesquisa atuais e anteriores na trajetória de Ricardo S
 
 | | |
 |---|---|
-| <span data-i18n="groups-role">**Função**</span> | <span data-i18n="groups-cridi-role">Coordenador (2019–2026); membro desde 2008</span> |
-| <span data-i18n="groups-status">**Status**</span> | <span data-i18n="groups-cridi-status">Ativo, sem atividades recentes; em transição de coordenação em 2026</span> |
+| <span data-i18n="groups-role">**Função**</span> | <span data-i18n="groups-cridi-role">Coordenador (2019–2026); membro de 2008 a 2026</span> |
+| <span data-i18n="groups-status">**Status**</span> | <span data-i18n="groups-cridi-status">Não participa mais</span> |
 
 ## GEPICC
 

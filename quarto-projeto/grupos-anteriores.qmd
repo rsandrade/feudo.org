@@ -41,7 +41,7 @@ description: "Grupos de pesquisa atuais e anteriores na trajetória de Ricardo S
 
 ## GEPINDI
 
-<span data-i18n="groups-gepindi-fullname">**Grupo de Estudos e Pesquisas em Informação e Documentação para a Integração**</span>
+<span data-i18n="groups-gepindi-fullname">**Grupo de Estudos em Políticas de Informação e Inclusão Digital**</span>
 
 | | |
 |---|---|

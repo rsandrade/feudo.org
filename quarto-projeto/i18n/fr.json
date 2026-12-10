@@ -155,8 +155,8 @@
   "edu-phd": "<strong>Doctorat</strong> (non achevé) : Information et communication sur les plateformes numériques, <a href=\"https://www.up.pt\">Université de Porto</a> et <a href=\"https://www.ua.pt\">Université d’Aveiro</a>, Portugal",
   "edu-msc": "<strong>Master</strong> en sciences de l’information : <a href=\"https://www.ufba.br\">Université fédérale de Bahia</a> (UFBA)",
   "edu-bach": "<strong>Licence</strong> en archivistique : <a href=\"https://www.ufba.br\">Université fédérale de Bahia</a> (UFBA)",
-  "grp-labhd": "<strong><a href=\"https://labhd.ufba.br\">LABHDUFBA</a></strong> (Laboratoire d’humanités numériques de l’UFBA) : Membre depuis 2024",
-  "grp-cridi": "<strong>CRIDI</strong> (Groupe d’études sur la culture, la représentation et l’information numériques) : coordinateur (2019–2026), membre de 2008 à 2026. N’en est plus membre. Groupe actif, sans activités récentes, avec une coordination en transition en 2026.",
+  "grp-labhd": "<strong><a href=\"https://labhd.ufba.br\">LABHDUFBA</a></strong> (Laboratoire d’humanités numériques de l’UFBA) : membre depuis 2024. Actif.",
+  "grp-cridi": "<strong>CRIDI</strong> (Groupe d’études sur la culture, la représentation et l’information numériques) : coordinateur (2019–2026) ; membre de 2008 à 2026. N’en est plus membre.",
   "grp-gepicc": "<strong>GEPICC</strong> (Groupe d’études et de recherche sur l’information, la communication et la culture) : Membre (2003–2008). Ne participe plus.",
   "grp-gepindi": "<strong>GEPINDI</strong> (Groupe d’études et de recherche sur l’information et la documentation pour l’intégration) : Membre (2004–2007). Groupe inactif.",
   "exp-junte": "<strong>Junte.se</strong> : Tech Lead (service de stockage cloud avec Nextcloud)",
@@ -213,5 +213,8 @@
   "link-text": "Texte",
   "link-site": "Site",
   "link-page": "Page",
-  "pubs-year": "<strong>Année :</strong>"
+  "pubs-year": "<strong>Année :</strong>",
+  "groups-labhd-fullname": "Laboratoire d’humanités numériques de l’UFBA",
+  "groups-labhd-role": "Membre depuis 2024",
+  "groups-labhd-status": "Actif"
 }

@@ -12,6 +12,15 @@ description: "Grupos de pesquisa atuais e anteriores na trajetória de Ricardo S
 
 <p data-i18n="groups-about">Grupos de pesquisa atuais e anteriores na trajetória de Ricardo Sodré Andrade.</p>
 
+## LABHDUFBA
+
+<span data-i18n="groups-labhd-fullname">**Laboratório de Humanidades Digitais da UFBA**</span>
+
+| | |
+|---|---|
+| <span data-i18n="groups-role">**Função**</span> | <span data-i18n="groups-labhd-role">Atuação desde 2024</span> |
+| <span data-i18n="groups-status">**Status**</span> | <span data-i18n="groups-labhd-status">Ativo</span> |
+
 ## CRIDI
 
 <span data-i18n="groups-cridi-fullname">**Grupo de Estudos sobre Cultura, Representação e Informação Digitais**</span>

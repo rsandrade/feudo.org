@@ -155,8 +155,8 @@
   "edu-phd": "<strong>Doctorat</strong> (nefinalizat): Informație și Comunicare pe Platforme Digitale, <a href=\"https://www.up.pt\">Universitatea din Porto</a> și <a href=\"https://www.ua.pt\">Universitatea din Aveiro</a>, Portugalia",
   "edu-msc": "<strong>Master</strong> în Știința Informației: <a href=\"https://www.ufba.br\">Universitatea Federală din Bahia</a> (UFBA)",
   "edu-bach": "<strong>Licență</strong> în Arhivistică: <a href=\"https://www.ufba.br\">Universitatea Federală din Bahia</a> (UFBA)",
-  "grp-labhd": "<strong><a href=\"https://labhd.ufba.br\">LABHDUFBA</a></strong> (Laboratorul de Științe Umaniste Digitale al UFBA): Membru din 2024",
-  "grp-cridi": "<strong>CRIDI</strong> (Grupul de Studii despre Cultură, Reprezentare și Informație Digitală): coordonator (2019–2026), membru din 2008 până în 2026. Nu mai este membru. Grup activ, fără activități recente, cu coordonarea în tranziție în 2026.",
+  "grp-labhd": "<strong><a href=\"https://labhd.ufba.br\">LABHDUFBA</a></strong> (Laboratorul de Științe Umaniste Digitale al UFBA): membru din 2024. Activ.",
+  "grp-cridi": "<strong>CRIDI</strong> (Grupul de Studii despre Cultură, Reprezentare și Informație Digitală): coordonator (2019–2026); membru din 2008 până în 2026. Nu mai este membru.",
   "grp-gepicc": "<strong>GEPICC</strong> (Grup de Studii și Cercetare în Informație, Comunicație și Cultură): Membru (2003–2008). Nu mai participă.",
   "grp-gepindi": "<strong>GEPINDI</strong> (Grup de Studii și Cercetare în Informație și Documentare pentru Integrare): Membru (2004–2007). Grup inactiv.",
   "exp-junte": "<strong>Junte.se</strong>: Tech Lead (serviciu de stocare cloud cu Nextcloud)",
@@ -213,5 +213,8 @@
   "link-text": "Text",
   "link-site": "Site",
   "link-page": "Pagină",
-  "pubs-year": "<strong>An:</strong>"
+  "pubs-year": "<strong>An:</strong>",
+  "groups-labhd-fullname": "Laboratorul de Științe Umaniste Digitale al UFBA",
+  "groups-labhd-role": "Membru din 2024",
+  "groups-labhd-status": "Activ"
 }

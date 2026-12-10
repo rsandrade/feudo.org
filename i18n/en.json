@@ -155,8 +155,8 @@
   "edu-phd": "<strong>PhD</strong> (not completed): Information and Communication on Digital Platforms, <a href=\"https://www.up.pt\">University of Porto</a> and <a href=\"https://www.ua.pt\">University of Aveiro</a>, Portugal",
   "edu-msc": "<strong>Master's</strong> in Information Science: <a href=\"https://www.ufba.br\">Federal University of Bahia</a> (UFBA)",
   "edu-bach": "<strong>Bachelor's</strong> in Archival Science: <a href=\"https://www.ufba.br\">Federal University of Bahia</a> (UFBA)",
-  "grp-labhd": "<strong><a href=\"https://labhd.ufba.br\">LABHDUFBA</a></strong> (Digital Humanities Laboratory at UFBA): Member since 2024",
-  "grp-cridi": "<strong>CRIDI</strong> (Study Group on Culture, Representation, and Digital Information): Coordinator (2019–2026), member from 2008 to 2026. He is no longer a member. The group is active, with no recent activities, and its coordination is in transition in 2026.",
+  "grp-labhd": "<strong><a href=\"https://labhd.ufba.br\">LABHDUFBA</a></strong> (Digital Humanities Laboratory at UFBA): Member since 2024. Active.",
+  "grp-cridi": "<strong>CRIDI</strong> (Study Group on Culture, Representation, and Digital Information): Coordinator (2019–2026); member from 2008 to 2026. No longer a member.",
   "grp-gepicc": "<strong>GEPICC</strong> (Study and Research Group on Information, Communication and Culture): Member (2003–2008). No longer participating.",
   "grp-gepindi": "<strong>GEPINDI</strong> (Study and Research Group on Information and Documentation for Integration): Member (2004–2007). Group inactive.",
   "exp-junte": "<strong>Junte.se</strong>: Tech Lead (cloud storage service with Nextcloud)",
@@ -213,5 +213,8 @@
   "link-text": "Text",
   "link-site": "Website",
   "link-page": "Page",
-  "pubs-year": "<strong>Year:</strong>"
+  "pubs-year": "<strong>Year:</strong>",
+  "groups-labhd-fullname": "Digital Humanities Laboratory at UFBA",
+  "groups-labhd-role": "Member since 2024",
+  "groups-labhd-status": "Active"
 }
